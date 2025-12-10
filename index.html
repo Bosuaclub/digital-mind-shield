@@ -4,8 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Digital Mind Shield</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
         theme: {
@@ -16,17 +18,20 @@
             colors: {
               glass: "rgba(255, 255, 255, 0.05)",
               glassBorder: "rgba(255, 255, 255, 0.1)",
-              primary: "#6366f1", // Indigo 500
-              secondary: "#ec4899", // Pink 500
+              primary: "#6366f1",
+              secondary: "#ec4899",
             }
           }
         }
       }
     </script>
+
     <style>
       body {
         background-color: #0f172a; /* Slate 950 */
         color: #f8fafc;
+        margin: 0;
+        font-family: 'Inter', sans-serif;
       }
       .glass-panel {
         background: rgba(15, 23, 42, 0.6);
@@ -34,6 +39,7 @@
         -webkit-backdrop-filter: blur(12px);
         border: 1px solid rgba(255, 255, 255, 0.1);
       }
+      /* Ẩn thanh cuộn */
       .scrollbar-hide::-webkit-scrollbar {
           display: none;
       }
@@ -42,20 +48,10 @@
           scrollbar-width: none;
       }
     </style>
-  <script type="importmap">
-{
-  "imports": {
-    "react": "https://aistudiocdn.com/react@^19.2.1",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
-    "react/": "https://aistudiocdn.com/react@^19.2.1/",
-    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
-    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
-    "recharts": "https://aistudiocdn.com/recharts@^3.5.1"
-  }
-}
-</script>
-</head>
+  </head>
   <body>
     <div id="root"></div>
+
+    <script type="module" src="/index.tsx"></script>
   </body>
 </html>
